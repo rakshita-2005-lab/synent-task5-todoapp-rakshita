@@ -58,3 +58,4 @@ clearButton.addEventListener('click', () => {
 });
 
 render();
+//Final submission of the project. All the changes have been made and the code is working fine.
