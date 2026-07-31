@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Focus List</title>
+  <title>FOCUS LIST</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,20 +11,20 @@
     <section class="card" aria-labelledby="app-title">
       <header>
         <p class="eyebrow">YOUR DAILY PLAN</p>
-        <h1 id="app-title">Focus List</h1>
-        <p class="subtitle">Keep the important things moving.</p>
+        <h2 id="app-title">Focus List</h2>
+        <p class="subtitle">Keep important things moving.</p>
       </header>
       <form id="task-form" class="task-form">
-        <label class="sr-only" for="task-input">New task</label>
+        <label class="sr-only" for="task-input">New Task</label>
         <input id="task-input" type="text" placeholder="What needs to be done?" maxlength="120" required autocomplete="off" />
-        <button type="submit">Add task</button>
+        <button type="submit">Add a task</button>
       </form>
       <div class="task-summary" aria-live="polite">
-        <span id="task-count">0 tasks remaining</span>
-        <button id="clear-completed" type="button">Clear completed</button>
+        <span id="task-count">0 tasks are remaining</span>
+        <button id="clear-completed" type="button">Clear Completed</button>
       </div>
       <ul id="task-list" class="task-list" aria-label="Task list"></ul>
-      <p id="empty-state" class="empty-state">Your list is clear. Add a task to get started.</p>
+      <p id="empty-state" class="empty-state">Your list is clear, add a task to get started.</p>
     </section>
   </main>
   <script src="script.js"></script>
