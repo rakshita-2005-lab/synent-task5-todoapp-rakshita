@@ -7,11 +7,11 @@ const clearButton = document.querySelector('#clear-completed');
 const STORAGE_KEY = 'focus-list-tasks';
 
 let tasks = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
-
+// Save tasks to localStorage
 function save() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
 }
-
+// Render the task list
 function render() {
   list.innerHTML = '';
   const remaining = tasks.filter(task => !task.completed).length;
